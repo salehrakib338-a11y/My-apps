@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle book binding base -->
+    <path
+        android:fillColor="#C7D2FE"
+        android:pathData="M24,43 L24,74 C33,71 43,72 54,77 C65,72 75,71 84,74 L84,43 L80,43 L80,70 C72,68 63,69 54,73 C45,69 36,68 28,70 L28,43 Z" />
+    <!-- Left open page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52.5,40 C44,36 34,37 28,40.5 L28,68.5 C34,65.5 44,66 52.5,70.5 Z" />
+    <!-- Right open page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55.5,40 C64,36 74,37 80,40.5 L80,68.5 C74,65.5 64,66 55.5,70.5 Z" />
+    <!-- Golden knowledge spark -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,20 L56.8,27.2 L64,30 L56.8,32.8 L54,40 L51.2,32.8 L44,30 L51.2,27.2 Z" />
+</vector>

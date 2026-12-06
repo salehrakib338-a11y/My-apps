@@ -1,0 +1,40 @@
+package com.example.data.local
+
+import android.content.Context
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+
+@Database(
+    entities = [
+        WeekEntity::class,
+        SubjectEntity::class,
+        TopicEntity::class,
+        PrayerDayEntity::class,
+        RewardEntity::class,
+        UserMetaEntity::class
+    ],
+    version = 1,
+    exportSchema = false
+)
+abstract class StudyDatabase : RoomDatabase() {
+    abstract fun studyDao(): StudyDao
+
+    companion object {
+        @Volatile
+        private var INSTANCE: StudyDatabase? = null
+
+        fun getInstance(context: Context): StudyDatabase {
+            return INSTANCE ?: synchronized(this) {
+                INSTANCE ?: Room.databaseBuilder(
+                    context.applicationContext,
+                    StudyDatabase::class.java,
+                    "study_routine_db"
+                )
+                    .fallbackToDestructiveMigration()
+                    .build()
+                    .also { INSTANCE = it }
+            }
+        }
+    }
+}

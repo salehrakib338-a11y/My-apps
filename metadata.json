@@ -1,0 +1,6 @@
+{
+  "name": "Study Routine",
+  "description": "20-week gamified study routine, daily prayer tracker, subject stopwatch, and reward shop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
